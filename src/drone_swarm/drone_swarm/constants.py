@@ -45,8 +45,8 @@ BASE_ROTOR_SPIN_RAD_S = 25.0
 
 
 # Inner-loop attitude PD gains [roll, pitch, yaw].
-ATTITUDE_KP: tuple[float, float, float] = (0.8, 0.8, 0.4)
-ATTITUDE_KD: tuple[float, float, float] = (0.15, 0.15, 0.10)
+ATTITUDE_KP: tuple[float, float, float] = (1.6, 1.6, 0.8)
+ATTITUDE_KD: tuple[float, float, float] = (0.3, 0.3, 0.2)
 
 
 # Formation geometry & virtual parallel spring-damper parameters.
