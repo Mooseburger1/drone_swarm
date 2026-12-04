@@ -1,0 +1,56 @@
+Formation validation summary (rotation)
+Target separation d* = 2.00 m, tolerance = ±0.08 m
+Samples: 2430, duration 48.6 s
+   Initial separations: d_12 = 3.329 m, d_13 = 3.315 m, d_23 = 3.154 m
+
+1. Reset at t = 0.00 s (goal (0.0, 0.0, 1.0) m, heading 0 deg)
+   Closest approach: 1.927 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 4.71 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: -4.2 mm, 47.1 mm
+     d_13: -4.2 mm, 47.2 mm
+     d_23: -1.6 mm, 49.6 mm
+   Centroid (mean): (-0.003, -0.000, 1.015) m
+   Heading error (mean): +0.00 deg
+
+2. Heading 60 deg at t = 12.20 s (goal (0.0, 0.0, 1.0) m, heading 60 deg)
+   d_12: peak error -121 mm at 0.64 s after event; range 1.879-2.043 m
+   d_13: peak error -116 mm at 0.64 s after event; range 1.884-2.044 m
+   d_23: peak error -124 mm at 0.66 s after event; range 1.876-2.042 m
+   Closest approach: 1.876 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 1.60 s
+   Heading settling time (within ±2 deg): 4.56 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: +0.2 mm, 22.2 mm
+     d_13: +0.2 mm, 22.2 mm
+     d_23: +0.7 mm, 22.9 mm
+   Centroid (mean): (-0.000, -0.001, 1.004) m
+   Heading error (mean): -0.01 deg
+
+3. Heading 120 deg at t = 24.34 s (goal (0.0, 0.0, 1.0) m, heading 120 deg)
+   d_12: peak error -82 mm at 0.56 s after event; range 1.918-2.021 m
+   d_13: peak error -84 mm at 0.58 s after event; range 1.916-2.021 m
+   d_23: peak error -89 mm at 0.58 s after event; range 1.911-2.021 m
+   Closest approach: 1.911 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 0.66 s
+   Heading settling time (within ±2 deg): 4.54 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: +0.5 mm, 14.0 mm
+     d_13: +0.8 mm, 14.0 mm
+     d_23: +0.2 mm, 14.0 mm
+   Centroid (mean): (-0.000, 0.001, 1.001) m
+   Heading error (mean): -0.01 deg
+
+4. Heading 180 deg at t = 36.48 s (goal (0.0, 0.0, 1.0) m, heading 180 deg)
+   d_12: peak error -73 mm at 0.58 s after event; range 1.927-2.016 m
+   d_13: peak error -76 mm at 0.60 s after event; range 1.924-2.016 m
+   d_23: peak error -82 mm at 0.60 s after event; range 1.918-2.016 m
+   Closest approach: 1.918 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 0.64 s
+   Heading settling time (within ±2 deg): 4.56 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: +0.4 mm, 14.5 mm
+     d_13: +0.3 mm, 14.5 mm
+     d_23: +0.2 mm, 14.8 mm
+   Centroid (mean): (0.000, -0.000, 1.001) m
+   Heading error (mean): -0.02 deg

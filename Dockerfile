@@ -33,6 +33,15 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 
+# 1b. The base image ships NumPy 2.x in /usr/local, which breaks Ubuntu's
+#     python3-matplotlib (built for NumPy 1.x). Install a NumPy-2-compatible
+#     matplotlib from pip, keeping the base image's NumPy version unchanged.
+#     Needed by the validation script (drone_swarm/validate_formation.py).
+RUN NUMPY_VERSION=$(python3 -c "import numpy; print(numpy.__version__)") && \
+    pip3 install --break-system-packages --no-cache-dir --ignore-installed \
+        "matplotlib>=3.9" "numpy==${NUMPY_VERSION}"
+
+
 # 2. Auto-source ROS 2 Jazzy and our workspace in every terminal
 RUN for rc in /etc/bash.bashrc /home/ubuntu/.bashrc /root/.bashrc; do \
         echo "umask 000" >> $rc && \

@@ -1,0 +1,37 @@
+Formation validation summary (translation_gust)
+Target separation d* = 2.00 m, tolerance = ±0.08 m
+Samples: 1822, duration 36.4 s
+   Initial separations: d_12 = 3.329 m, d_13 = 3.315 m, d_23 = 3.154 m
+
+1. Reset at t = 0.00 s (goal (0.0, 0.0, 1.0) m, heading 0 deg)
+   Closest approach: 1.924 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 4.75 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: -5.5 mm, 58.4 mm
+     d_13: -5.5 mm, 58.4 mm
+     d_23: -4.5 mm, 59.7 mm
+   Centroid (mean): (-0.000, 0.000, 1.022) m
+
+2. New 3D goal (3.0, 2.0, 2.0) at t = 12.22 s (goal (3.0, 2.0, 2.0) m, heading 0 deg)
+   d_12: peak error -41 mm at 0.66 s after event; range 1.959-2.039 m
+   d_13: peak error +45 mm at 0.26 s after event; range 1.982-2.045 m
+   d_23: peak error +45 mm at 0.24 s after event; range 1.982-2.045 m
+   Closest approach: 1.959 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 0.00 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: -0.0 mm, 8.2 mm
+     d_13: -0.0 mm, 8.2 mm
+     d_23: -0.2 mm, 8.5 mm
+   Centroid (mean): (3.000, 2.000, 2.000) m
+
+3. Gust on drone 1 at t = 24.36 s (goal (3.0, 2.0, 2.0) m, heading 0 deg)
+   d_12: peak error +617 mm at 0.42 s after event; range 1.948-2.617 m
+   d_13: peak error +271 mm at 0.38 s after event; range 1.944-2.271 m
+   d_23: peak error -211 mm at 0.68 s after event; range 1.789-2.063 m
+   Closest approach: 1.789 m (barrier not reached, activates at 0.95 m)
+   Separation settling time (all links within tolerance): 3.04 s
+   Steady state, last 3 s of phase (mean error, max |error|):
+     d_12: -2.3 mm, 40.2 mm
+     d_13: -2.3 mm, 40.2 mm
+     d_23: -1.5 mm, 38.9 mm
+   Centroid (mean): (2.999, 2.000, 2.011) m
