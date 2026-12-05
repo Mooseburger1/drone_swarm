@@ -29,6 +29,7 @@ setup(
       'console_scripts': [
           'swarm_sim = drone_swarm.swarm_sim_node:main',
           'swarm_controller = drone_swarm.swarm_controller_node:main',
+          'validate_formation = drone_swarm.validate_formation:main',
       ],
   },
 )
